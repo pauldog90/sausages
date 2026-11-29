@@ -1,4 +1,5 @@
 window.comics = [
+    "Images/Comics/261020-clawed.jpg",
     "Images/Comics/261113-outlook.jpg",
     "Images/Comics/261021-takeaway.jpg",
     "Images/Comics/261007-contacts.jpg",
