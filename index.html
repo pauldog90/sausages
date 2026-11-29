@@ -1,56 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sausage Bird and Friends</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W1D3088VDJ"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-W1D3088VDJ');
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sausage Bird — web comics, independent books and other nonsense.">
+<title>Sausage Bird | Comics &amp; Books</title>
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-  <header id="branding">
-	<img src="Images/Banners/banner.jpg">
+<main class="wrap">
+  <header>
+    <p class="eyebrow">WELCOME TO THE WORLD OF</p>
+    <h1>Sausage Bird<span>.</span></h1>
+    <p class="intro">Comics, books and other nonsense.</p>
   </header>
-    <div id="comic-container">
-        <img id="comic" src="" alt="Comic page">
-    </div>
-
-    <div id="caption"></div>
-    <div id="controls">
-
-      <button id="oldest-btn" class="icon-btn" aria-label="Oldest">
-      <img class="icon" src="Images/Buttons/oldest.jpg" alt="">
-      </button>
-
-      <button id="prev-btn" class="icon-btn" aria-label="Previous">
-      <img class="icon" src="Images/Buttons/previous.jpg" alt="">
-      </button>
-
-      <button id="random-btn" class="icon-btn" aria-label="random">
-      <img class="icon" src="Images/Buttons/random.jpg" alt="">
-      </button>
-
-      <button id="next-btn" class="icon-btn" aria-label="Next">
-      <img class="icon" src="Images/Buttons/next.jpg" alt="">
-      </button>
-
-      <button id="newest-btn" class="icon-btn" aria-label="Newest">
-      <img class="icon" src="Images/Buttons/newest.jpg" alt="">
-      </button>
-
-    </div>
-
-    <script src="comics.js"></script>
-    <script src="script.js"></script>
+  <nav class="choices" aria-label="Explore Sausage Bird">
+    <a class="choice" href="./Comics/">
+      <div class="art comics-art"><img src="images/sbcomics.png" alt="Sausage Bird and Friends"></div>
+      </h2></div>
+    </a>
+    <a class="choice" href="./Books/">
+      <div class="art books-art"><img src="images/sbb_logo.png" alt="Sausage Bird standing on an open book"></div>
+      </h2></div>
+    </a>
+  </nav>
+  <footer>© 2026 Sausage Bird</footer>
+</main>
 </body>
 </html>
-			
