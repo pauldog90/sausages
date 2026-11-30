@@ -7,8 +7,8 @@ const books = [{
   format: 'Paperback',
   image: 'images/hairless-bear.jpg',
   description: 'There once was a bear who had no hair! Join Bear on a silly rhyming adventure as he searches for a solution to his rather unusual problem.',
-  status: 'coming-soon', // available, sold-out, coming-soon
-  checkoutUrl: '' // Paste your hosted checkout URL here when ready.
+  status: 'available', // available, sold-out, coming-soon
+  checkoutUrl: 'https://square.link/u/AOZuU69F' // Paste your hosted checkout URL here when ready.
 }];
 const money = new Intl.NumberFormat('en-GB', {style:'currency',currency:'GBP'});
 const list = document.getElementById('book-list');
